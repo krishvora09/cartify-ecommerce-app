@@ -1,0 +1,17 @@
+INSERT INTO product (name, description, brand, price, category, release_date, product_available, stock_quantity)
+VALUES
+('iPhone 17', 'Apple smartphone with A17 chip', 'Apple', 79900.00, 'Mobiles', '2025-09-20', true, 25),
+('Samsung Galaxy S26', 'Flagship Android smartphone', 'Samsung', 89999.00, 'Mobiles', '2026-01-10', true, 30),
+('MacBook Air M2', 'Lightweight Apple laptop', 'Apple', 94900.00, 'Laptops', '2025-11-15', true, 12),
+('Dell XPS 13', 'Premium ultrabook laptop', 'Dell', 99999.00, 'Laptops', '2026-02-05', true, 10),
+('Sony Bravia 55 inch TV', '4K Ultra HD Smart LED TV', 'Sony', 89999.00, 'Electronics', '2025-10-01', true, 8),
+('Mi Soundbar Pro', 'Wireless Dolby Soundbar', 'Xiaomi', 6999.00, 'Electronics', '2026-01-25', true, 40),
+('Boat Rockerz 450', 'Wireless Bluetooth Headphones', 'Boat', 1499.00, 'Accessories', '2025-08-10', true, 100),
+('Logitech MX Master 3', 'Advanced wireless mouse', 'Logitech', 7999.00, 'Accessories', '2026-02-15', true, 50),
+('Noise Smartwatch X Pro', 'Advanced fitness smartwatch', 'Noise', 3499.00, 'Wearables', '2026-01-05', true, 60),
+('Men Cotton T-Shirt', 'Comfortable round neck t-shirt', 'Roadster', 599.00, 'Fashion', '2025-11-01', true, 120),
+('Women Kurti Set', 'Stylish ethnic wear set', 'Biba', 1799.00, 'Fashion', '2025-10-18', true, 90),
+('Aashirvaad Atta 5kg', 'Whole wheat flour', 'ITC', 320.00, 'Grocery', '2026-03-01', true, 200),
+('LG Double Door Fridge', '260L energy efficient fridge', 'LG', 30999.00, 'Appliances', '2025-12-10', true, 15),
+('Atomic Habits', 'Self improvement book', 'James Clear', 499.00, 'Books', '2025-06-01', true, 100),
+('PlayStation 5', 'Next-gen gaming console', 'Sony', 49999.00, 'Gaming', '2025-09-10', true, 10);
